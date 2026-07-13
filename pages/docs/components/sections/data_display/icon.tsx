@@ -8,12 +8,12 @@ import { cn } from '@/shared/react-core-shared/util/cn';
 import {
     mdiAccount,
     mdiAccountCircle,
-    mdiBell,
     mdiBicycle,
     mdiCheck,
     mdiClose,
     mdiCog,
     mdiEye,
+    mdiFile,
     mdiHome,
     mdiMagnify,
     mdiMenu,
@@ -48,7 +48,7 @@ const IconSection = () => (
         <ExampleGrid>
             <Icon path={mdiHome} size={1} />
             <Icon path={mdiCog} size={1} />
-            <Icon path={mdiBell} size={1} />
+            <Icon path={mdiFile} size={1} />
             <Icon path={mdiAccount} size={1} />
             <Icon path={mdiMagnify} size={1} />
         </ExampleGrid>
