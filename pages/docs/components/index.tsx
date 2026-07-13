@@ -6,6 +6,7 @@ import ButtonIconSection from '@/shared/react-core-shared/pages/docs/components/
 import ButtonSliderSection from '@/shared/react-core-shared/pages/docs/components/sections/buttons/button-slider';
 import ButtonToggleSection from '@/shared/react-core-shared/pages/docs/components/sections/buttons/button-toggle';
 import AvatarSection from '@/shared/react-core-shared/pages/docs/components/sections/data_display/avatar';
+import IconSection from '@/shared/react-core-shared/pages/docs/components/sections/data_display/icon';
 import AccordionSection from '@/shared/react-core-shared/pages/docs/components/sections/disclosure/accordion';
 import InputCheckboxSection from '@/shared/react-core-shared/pages/docs/components/sections/inputs/input-checkbox';
 import InputDateSection from '@/shared/react-core-shared/pages/docs/components/sections/inputs/input-date';
@@ -41,6 +42,7 @@ type ComponentId =
     | 'dialog'
     | 'drawer'
     | 'highlight'
+    | 'icon'
     | 'input'
     | 'input-checkbox'
     | 'input-date'
@@ -65,6 +67,7 @@ const ALL_IDS: readonly ComponentId[] = [
     'dialog',
     'drawer',
     'highlight',
+    'icon',
     'input',
     'input-checkbox',
     'input-date',
@@ -90,7 +93,10 @@ const navGroups: { label: string; items: NavItem[] }[] = [
         label: 'Buttons',
     },
     {
-        items: [{ id: 'avatar', label: 'Avatar' }],
+        items: [
+            { id: 'avatar', label: 'Avatar' },
+            { id: 'icon', label: 'Icon' },
+        ],
         label: 'Data Display',
     },
     {
@@ -146,6 +152,7 @@ const sectionMap: Record<ComponentId, ReactNode> = {
     dialog: <DialogSection />,
     drawer: <DrawerSection />,
     highlight: <HighlightSection />,
+    icon: <IconSection />,
     input: <InputTextSection />,
     'input-checkbox': <InputCheckboxSection />,
     'input-date': <InputDateSection />,
