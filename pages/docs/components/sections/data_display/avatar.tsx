@@ -35,13 +35,13 @@ const AvatarSection = () => (
         <SectionTitle>1. Uso Simples</SectionTitle>
 
         <ExampleGrid>
-            <Avatar src={'\\avatar\\avatar.png'} />
+            <Avatar src={'\\avatar\\logo.png'} />
             <Avatar name={'Segun Adebayo'} />
         </ExampleGrid>
 
         <CodeBlock
             code={`\
-<Avatar src="\\\\avatar\\\\avatar.png" />
+<Avatar src="\\\\avatar\\\\logo.png" />
 <Avatar name="Segun Adebayo" />`}
         />
 
@@ -178,16 +178,16 @@ const AvatarSection = () => (
                     key={pallet}
                     pallet={pallet}
                     ring
-                    src={'\\avatar\\avatar.png'}
+                    src={'\\avatar\\logo.png'}
                 />
             ))}
         </ExampleGrid>
 
         <CodeBlock
             code={`\
-<Avatar ring pallet="red" src="\\\\avatar\\\\avatar.png" />
-<Avatar ring pallet="blue" src="\\\\avatar\\\\avatar.png" />
-<Avatar ring pallet="green" src="\\\\avatar\\\\avatar.png" />`}
+<Avatar ring pallet="red" src="\\\\avatar\\\\logo.png" />
+<Avatar ring pallet="blue" src="\\\\avatar\\\\logo.png" />
+<Avatar ring pallet="green" src="\\\\avatar\\\\logo.png" />`}
         />
 
         <SectionTitle>9. Tabela de Props</SectionTitle>
