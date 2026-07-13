@@ -20,7 +20,12 @@ import {
 } from 'react';
 
 export type VariantAccordionType =
-    'ghost' | 'outline' | 'plain' | 'solid' | 'subtle' | 'surface';
+    | 'ghost'
+    | 'outline'
+    | 'plain'
+    | 'solid'
+    | 'subtle'
+    | 'surface';
 
 const variantsContainer = {
     ghost: accordionGhostColors,

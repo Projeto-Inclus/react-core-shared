@@ -11,6 +11,7 @@ git submodule add https://github.com/Projeto-Inclus/react-core-shared.git src/sh
 ```
 
 Esse comando cria automaticamente:
+
 - O arquivo `.gitmodules` na raiz do projeto
 - O registro do submodule no `.git/config`
 - O clone do repositório em `src/shared/react-core-shared`
@@ -72,23 +73,23 @@ react-core-shared/
 
 O projeto que consumir este submodule precisa ter instalado:
 
-| Pacote       | Versão  | Tipo            |
-| ------------ | ------- | --------------- |
-| react        | >= 19   | peerDependency  |
-| react-dom    | >= 19   | peerDependency  |
-| tailwindcss  | >= 4    | peerDependency  |
-| clsx         | ^2      | dependency      |
-| tailwind-merge | ^3   | dependency      |
-| @mdi/js      | ^7      | dependency      |
-| @mdi/react   | ^1      | dependency      |
+| Pacote         | Versão | Tipo           |
+| -------------- | ------ | -------------- |
+| react          | >= 19  | peerDependency |
+| react-dom      | >= 19  | peerDependency |
+| tailwindcss    | >= 4   | peerDependency |
+| clsx           | ^2     | dependency     |
+| tailwind-merge | ^3     | dependency     |
+| @mdi/js        | ^7     | dependency     |
+| @mdi/react     | ^1     | dependency     |
 
 ## Uso nos componentes
 
 ```typescript
 // Imports usando o alias configurado no tsconfig
-import Button from '@/shared/react-core-shared/components/buttons/button'
-import { cn } from '@/shared/react-core-shared/util/cn'
-import { useAuth } from '@/shared/react-core-shared/contexts/auth-context'
+import Button from '@/shared/react-core-shared/components/buttons/button';
+import { cn } from '@/shared/react-core-shared/util/cn';
+import { useAuth } from '@/shared/react-core-shared/contexts/auth-context';
 ```
 
 > **Nota:** Ajuste o alias de import conforme a configuração de `tsconfig.json` do seu projeto.

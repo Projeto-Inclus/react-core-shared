@@ -29,7 +29,11 @@ import type { CSSProperties, ReactNode } from 'react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 export type VariantSliderType =
-    'ghost' | 'outline' | 'solid' | 'subtle' | 'surface';
+    | 'ghost'
+    | 'outline'
+    | 'solid'
+    | 'subtle'
+    | 'surface';
 
 type SliderColorMap = {
     container: Record<ColorPalletType, string>;

@@ -9,7 +9,12 @@ import { cn } from '@/shared/react-core-shared/util/cn';
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 
 export type VariantButtonType =
-    'ghost' | 'outline' | 'plain' | 'solid' | 'subtle' | 'surface';
+    | 'ghost'
+    | 'outline'
+    | 'plain'
+    | 'solid'
+    | 'subtle'
+    | 'surface';
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
     pallet?: ColorPalletType;

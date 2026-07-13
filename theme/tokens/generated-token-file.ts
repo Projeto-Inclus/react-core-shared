@@ -6,7 +6,9 @@ import { fileURLToPath, pathToFileURL } from 'url';
 
 export type TokenPrimitive = string | number | boolean | null;
 export type TokenValue =
-    TokenPrimitive | TokenValue[] | { [key: string]: TokenValue };
+    | TokenPrimitive
+    | TokenValue[]
+    | { [key: string]: TokenValue };
 
 export type GeneratedTokenDefinition<TValue extends TokenValue> = {
     exportName: string;

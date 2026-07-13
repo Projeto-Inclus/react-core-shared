@@ -11,7 +11,12 @@ import { Icon } from '@mdi/react';
 import type { ButtonHTMLAttributes } from 'react';
 
 export type VariantButtonType =
-    'ghost' | 'outline' | 'plain' | 'solid' | 'subtle' | 'surface';
+    | 'ghost'
+    | 'outline'
+    | 'plain'
+    | 'solid'
+    | 'subtle'
+    | 'surface';
 
 const variants = {
     ghost: buttonColseGhostColors,
