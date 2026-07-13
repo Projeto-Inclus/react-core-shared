@@ -1,6 +1,6 @@
 # react-core-shared
 
-Biblioteca compartilhada de design system, componentes reutilizáveis, utilitários, tipos e tokens de tema para os projetos do Projeto Inclus.
+Biblioteca compartilhada de design system, componentes reutilizáveis, utilitários, tipos e tokens de tema para os projetos.
 
 > **Nota:** Este é um repositório somente leitura. Alterações são feitas exclusivamente pelo mantenedor.
 
