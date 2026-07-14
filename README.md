@@ -1,6 +1,6 @@
 # react-core-shared
 
-Biblioteca compartilhada de design system, componentes reutilizáveis, utilitários, tipos e tokens de tema para os projetos.
+Biblioteca compartilhada de design system, componentes reutilizáveis, utilitários, tipos e tokens de tema.
 
 > **Nota:** Este é um repositório somente leitura. Alterações são feitas exclusivamente pelo mantenedor.
 
@@ -25,8 +25,6 @@ git commit -m "Adiciona react-core-shared como submodule"
 
 ## Configurar clone automático
 
-Para que qualquer pessoa que clonar o projeto já baixe o submodule automaticamente:
-
 ```bash
 # Clone com submodule
 git clone --recurse-submodules https://github.com/seu-usuario/seu-projeto.git
@@ -44,18 +42,13 @@ git submodule update
 
 ## Manter atualizado
 
-Para puxar as versões mais recentes do react-core-shared:
-
 ```bash
 git submodule update --remote src/shared/react-core-shared
-```
-
-Depois, commitar a mudança de referência:
-
-```bash
 git add src/shared/react-core-shared
 git commit -m "Atualiza react-core-shared"
 ```
+
+---
 
 ## Estrutura
 
@@ -69,19 +62,28 @@ react-core-shared/
 └── util/             # Utilitários (cn, mask)
 ```
 
+---
+
 ## Dependências
 
 O projeto que consumir este submodule precisa ter instalado:
 
-| Pacote         | Versão | Tipo           |
-| -------------- | ------ | -------------- |
-| react          | >= 19  | peerDependency |
-| react-dom      | >= 19  | peerDependency |
-| tailwindcss    | >= 4   | peerDependency |
-| clsx           | ^2     | dependency     |
-| tailwind-merge | ^3     | dependency     |
-| @mdi/js        | ^7     | dependency     |
-| @mdi/react     | ^1     | dependency     |
+| Pacote               | Versão  | Tipo           |
+| -------------------- | ------- | -------------- |
+| react                | >= 19   | peerDependency |
+| react-dom            | >= 19   | peerDependency |
+| tailwindcss          | >= 4    | peerDependency |
+| clsx                 | ^2      | dependency     |
+| tailwind-merge       | ^3      | dependency     |
+| @mdi/js              | ^7      | dependency     |
+| @mdi/react           | ^1      | dependency     |
+| vite                 | >= 8    | dependency     |
+| @vitejs/plugin-react | >= 6    | dependency     |
+| @tailwindcss/vite    | >= 4    | dependency     |
+| vite-plugin-pages    | >= 0.33 | dependency     |
+| typescript           | >= 6    | devDependency  |
+| eslint               | >= 10   | devDependency  |
+| prettier             | >= 3    | devDependency  |
 
 ## Uso nos componentes
 
@@ -93,3 +95,13 @@ import { useAuth } from '@/shared/react-core-shared/contexts/auth-context';
 ```
 
 > **Nota:** Ajuste o alias de import conforme a configuração de `tsconfig.json` do seu projeto.
+
+---
+
+## Checklist ao criar um novo projeto
+
+1. [ ] Clonar o submodule: `git submodule add https://github.com/Projeto-Inclus/react-core-shared.git src/shared/react-core-shared`
+2. [ ] Instalar dependências do shared: `npm install clsx tailwind-merge @mdi/js @mdi/react`
+3. [ ] Configurar alias `@` → `./src/*` no `tsconfig.app.json` e no `vite.config.ts`
+4. [ ] Garantir que `react`, `react-dom` e `tailwindcss` estejam instalados (peerDependencies)
+5. [ ] Testar: `npm run lint && npm run typecheck && npm run dev`
